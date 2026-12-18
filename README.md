@@ -9,10 +9,19 @@
 
 ||  💻 Web · Android · Windows · Linux  ||
 
+* 🌐  [Portfolio](https://daniels-soares67-portfolio.vercel.app/)
 * 🔗  Contact me at [daniels-soares67@hotmail.com](mailto:daniels-soares67@hotmail.com) or [danielssoares@orange.fr](mailto:danielssoares@orange.fr)
-* 🌐  Based in Alsace, France. I’m in my third year of Multimedia and Internet Studies in Haguenau, specialising in web development and interactive applications.
+* 📍  Based in Alsace, France. I’m in my third year of Multimedia and Internet Studies in Haguenau, specialising in web development and interactive applications.
 * 🧠  I lead development and maintenance of [N-Zik](https://github.com/N-Zik-Group/N-Zik), an open-source Android music player built with Kotlin and Jetpack Compose. I also work on its Windows and Linux companion.
 
+
+## 🚀 Selected projects
+
+- **[N-Zik](https://github.com/N-Zik-Group/N-Zik)** · I lead development of this Android music player, including the playback experience and library navigation.
+- **[N-Zik Desktop Companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon)** · A Windows and Linux companion that pairs with the Android app to browse music and manage the queue.
+- **[Better-Lyrics](https://github.com/N-Zik-Group/Better-Lyrics)** · A library for parsing timed lyrics and synchronising individual words with playback.
+- **[Python Discord Bot](https://github.com/NEVARLeVrai/custom-discord-python-bot)** · Moderation, reminders, audio playback and link conversion for Discord servers.
+- **[RiPlay](https://github.com/NEVARLeVrai/RiPlay)** · My contributions to this Android player include playback fixes and live theme switching.
 
 ## 💓 Donations
 You can support my work through GitHub Sponsors, Patreon or Buy Me a Coffee.
