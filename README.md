@@ -21,7 +21,9 @@ You can support my work through GitHub Sponsors, Patreon or Buy Me a Coffee.
 <a href="https://www.patreon.com/NEVARLeVrai"><img alt="Patreon" src="https://img.shields.io/badge/Patreon-FF424D?style=plastic&logo=patreon&logoColor=white" /></a>
 <a href="https://buymeacoffee.com/nevarlevrai"><img alt="BuyMeACoffee" src="https://raw.githubusercontent.com/pachadotdev/buymeacoffee-badges/main/bmc-yellow.svg" /></a>
 
-## 😏 Skills
+## 😏 Languages & Frameworks
+
+I’ve used these languages, frameworks and tools in personal projects, coursework or internships. Some are part of my daily work, while others I’ve only tried out.
 
 <div>
   <a href="https://en.wikipedia.org/wiki/Java_(programming_language)" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" height="36" alt="Java"/></a>
