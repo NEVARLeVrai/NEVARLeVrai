@@ -1,5 +1,7 @@
 # Daniels Soares · Développeur logiciel
 
+Je développe des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux.
+
 Je suis en **3e année de BUT MMI** à l’IUT de Haguenau, parcours Développement web et dispositifs interactifs. Je recherche un stage et reste ouvert à une alternance ou à un emploi.
 
 [Portfolio](https://daniels-soares67-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/daniels-soares67/) · [daniels-soares67@hotmail.com](mailto:daniels-soares67@hotmail.com)
@@ -17,6 +19,7 @@ Je suis en **3e année de BUT MMI** à l’IUT de Haguenau, parcours Développem
 | --- | --- |
 | Android | Kotlin, Jetpack Compose, Android Studio |
 | Web et back-end | PHP, Twig, HTML, CSS, JavaScript, MySQL |
+| Applications de bureau | Windows, Linux |
 | Logiciel et données | C# / .NET, Python, SQL Server |
 | Outils et infrastructure | Git, GitHub, Linux, Docker, VirtualBox |
 | Pratique à l’IUT | Symfony, Tailwind CSS |
