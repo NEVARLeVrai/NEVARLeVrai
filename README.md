@@ -18,12 +18,8 @@
 
 ## 🚀 Selected projects
 
-- **[N-Zik](https://github.com/N-Zik-Group/N-Zik)** · I work on audio playback, queue management and library navigation in the Android app.
-- **[N-Zik Desktop Companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon)** · A Windows and Linux companion that pairs with the Android app to browse music and manage the queue.
-- **[Better-Lyrics](https://github.com/N-Zik-Group/Better-Lyrics)** · A library for parsing timed lyrics and synchronising individual words with playback.
-- **[OmniMusique](https://github.com/BUT-DW-Projects-SOARES/SAE-301)** · A web platform for music lessons, sheet music and second-hand instruments, built with PHP, Twig and MySQL.
+- **[N-Zik](https://github.com/N-Zik-Group/N-Zik)** · I work on audio playback, queue management and library navigation for Android, alongside the [desktop companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon) and [Better-Lyrics](https://github.com/N-Zik-Group/Better-Lyrics).
 - **[Python Discord Bot](https://github.com/NEVARLeVrai/custom-discord-python-bot)** · Moderation, reminders, audio playback and link conversion for Discord servers.
-- **[RiPlay](https://github.com/NEVARLeVrai/RiPlay)** · My contributions to this Android player include playback fixes and live theme switching.
 
 ## 💓 Donations
 You can support my work through GitHub Sponsors, Patreon or Buy Me a Coffee.
