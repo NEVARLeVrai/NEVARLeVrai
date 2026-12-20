@@ -1,0 +1,55 @@
+name: Update contribution animation
+on:
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/contributions.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calendar
+          path: dist/github-snake-dark.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: calendar
+          path: ${{ runner.temp }}/calendar
+      - run: |
+          if git ls-remote --exit-code origin refs/heads/output; then
+            git fetch --depth=1 origin refs/heads/output
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan output
+          fi
+          cp "$RUNNER_TEMP/calendar/github-snake-dark.svg" .
+          git add github-snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution calendar"
+          git push origin HEAD:refs/heads/output
