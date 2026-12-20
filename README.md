@@ -18,8 +18,8 @@
 
 ## 🚀 Selected projects
 
-- **[N-Zik](https://github.com/N-Zik-Group/N-Zik)** · I work on audio playback, queue management and library navigation for Android, alongside the [desktop companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon) and [Better-Lyrics](https://github.com/N-Zik-Group/Better-Lyrics).
-- **[Python Discord Bot](https://github.com/NEVARLeVrai/custom-discord-python-bot)** · Moderation, reminders, audio playback and link conversion for Discord servers.
+- **[N-Zik](https://github.com/N-Zik-Group)** · I maintain the [Android player](https://github.com/N-Zik-Group/N-Zik), work on the [Windows and Linux companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon) and organise shared development tools in [N-Zik Workspace](https://github.com/N-Zik-Group/N-Zik-Workspace).
+- **Discord bots** · My [Python Discord Bot](https://github.com/NEVARLeVrai/custom-discord-python-bot) handles moderation, reminders and music playback. For [Fab Seller Tracker Bot](https://github.com/NEVARLeVrai/FabSellerTrackerBot), I added translations, logging and a queue for announcements.
 
 ## 💓 Donations
 You can support my work through GitHub Sponsors, Patreon or Buy Me a Coffee.
