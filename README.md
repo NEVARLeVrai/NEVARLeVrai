@@ -3,23 +3,25 @@
 
 <div align ="center">
 
-![snake gif](https://github.com/chayotic/chayotic/blob/output/github-snake-dark.svg)
+![My GitHub contribution calendar](https://raw.githubusercontent.com/NEVARLeVrai/NEVARLeVrai/output/github-snake-dark.svg)
 
 </div>
 
-||  💻 Web · Android · Windows · Linux  ||
+💻 **Web · Android · Windows · Linux**
 
+* 💼  I’m looking for a **software development internship** for my third year. I’m also open to a work-study position or a job.
 * 🌐  [Portfolio](https://daniels-soares67-portfolio.vercel.app/)
 * 🔗  Contact me at [daniels-soares67@hotmail.com](mailto:daniels-soares67@hotmail.com) or [danielssoares@orange.fr](mailto:danielssoares@orange.fr)
 * 📍  Based in Alsace, France. I’m in my third year of Multimedia and Internet Studies in Haguenau, specialising in web development and interactive applications.
-* 🧠  I lead development and maintenance of [N-Zik](https://github.com/N-Zik-Group/N-Zik), an open-source Android music player built with Kotlin and Jetpack Compose. I also work on its Windows and Linux companion.
+* 🧠  I’m the lead developer and maintainer of [N-Zik](https://github.com/N-Zik-Group/N-Zik), an open-source Android music player built with Kotlin and Jetpack Compose. I also work on its Windows and Linux companion.
 
 
 ## 🚀 Selected projects
 
-- **[N-Zik](https://github.com/N-Zik-Group/N-Zik)** · I lead development of this Android music player, including the playback experience and library navigation.
+- **[N-Zik](https://github.com/N-Zik-Group/N-Zik)** · I work on audio playback, queue management and library navigation in the Android app.
 - **[N-Zik Desktop Companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon)** · A Windows and Linux companion that pairs with the Android app to browse music and manage the queue.
 - **[Better-Lyrics](https://github.com/N-Zik-Group/Better-Lyrics)** · A library for parsing timed lyrics and synchronising individual words with playback.
+- **[OmniMusique](https://github.com/BUT-DW-Projects-SOARES/SAE-301)** · A web platform for music lessons, sheet music and second-hand instruments, built with PHP, Twig and MySQL.
 - **[Python Discord Bot](https://github.com/NEVARLeVrai/custom-discord-python-bot)** · Moderation, reminders, audio playback and link conversion for Discord servers.
 - **[RiPlay](https://github.com/NEVARLeVrai/RiPlay)** · My contributions to this Android player include playback fixes and live theme switching.
 
@@ -32,7 +34,7 @@ You can support my work through GitHub Sponsors, Patreon or Buy Me a Coffee.
 
 ## 😏 Languages & Frameworks
 
-I’ve used these languages, frameworks and tools in personal projects, coursework or internships. Some are part of my daily work, while others I’ve only tried out.
+I’ve used these languages, frameworks and tools in personal projects, coursework or internships. My experience ranges from everyday use to short experiments.
 
 <div>
   <a href="https://en.wikipedia.org/wiki/Java_(programming_language)" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" height="36" alt="Java"/></a>
@@ -86,7 +88,7 @@ I’ve used these languages, frameworks and tools in personal projects, coursewo
 <p>
   <img src="https://wsrv.nl/?url=avatars.githubusercontent.com/u/292738521?v=4&w=50&h=50&fit=cover&mask=circle&output=png" alt="N-Zik-Group"/>
   &nbsp;
-  <a href="https://github.com/N-Zik-Group">N-Zik-Group</a> · N-Zik - Multilingual Android player for YouTube Music
+  <a href="https://github.com/N-Zik-Group">N-Zik-Group</a> · Open-source music player for Android, desktop companion and supporting libraries
 </p>
 
 <p>
@@ -108,6 +110,6 @@ I’ve used these languages, frameworks and tools in personal projects, coursewo
 </p>
 
 ## 📊 GitHub Stats
-<a href="https://nice-readme.vercel.app/github-stats" target="_blank" rel="noopener noreferrer"><img src="https://helio-github-stats.vercel.app/api?username=NEVARLeVrai&custom_title=GitHub+Stats&theme=dark&title_color=a231ed&text_color=4f4257&icon_color=af4bf1&ring_color=a231ed&border_color=e4e2e2&hide_border=false&locale=en&border_radius=10&card_width=466&hide_title=false&hide_rank=false&rank_icon=default&show_icons=true&include_all_commits=false&line_height=25&text_bold=true&disable_animations=false&number_format=long" alt="GitHub Stats" width="466" height="auto" loading="lazy" /></a>
+<a href="https://nice-readme.vercel.app/github-stats" target="_blank" rel="noopener noreferrer"><img src="https://helio-github-stats.vercel.app/api?username=NEVARLeVrai&custom_title=GitHub+Stats&theme=dark&title_color=a231ed&text_color=c9d1d9&icon_color=af4bf1&ring_color=a231ed&border_color=e4e2e2&hide_border=false&locale=en&border_radius=10&card_width=466&hide_title=false&hide_rank=false&rank_icon=default&show_icons=true&include_all_commits=false&line_height=25&text_bold=true&disable_animations=false&number_format=long" alt="GitHub Stats" width="466" height="auto" loading="lazy" /></a>
  <a href="https://nice-readme.vercel.app/top-langs" target="_blank" rel="noopener noreferrer"><img src="https://helio-github-stats.vercel.app/api/top-langs?username=NEVARLeVrai&layout=normal&stats_format=percentages&theme=dark&hide_border=false&border_radius=10&card_width=466&locale=en&custom_title=Most+Used+Languages&langs_count=20" alt="Most Used Languages" width="466" height="auto" loading="lazy" /></a>
  
