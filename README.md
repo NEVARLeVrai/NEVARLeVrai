@@ -15,12 +15,6 @@
 * 📍  Based in Alsace, France. I’m in my third year of Multimedia and Internet Studies in Haguenau, specialising in web development and interactive applications.
 * 🧠  I’m the lead developer and maintainer of [N-Zik](https://github.com/N-Zik-Group/N-Zik), an open-source Android music player built with Kotlin and Jetpack Compose. I also work on its Windows and Linux companion.
 
-
-## 🚀 Selected projects
-
-- **[N-Zik](https://github.com/N-Zik-Group)** · I maintain the [Android player](https://github.com/N-Zik-Group/N-Zik), work on the [Windows and Linux companion](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon) and organise shared development tools in [N-Zik Workspace](https://github.com/N-Zik-Group/N-Zik-Workspace).
-- **Discord bots** · My [Python Discord Bot](https://github.com/NEVARLeVrai/custom-discord-python-bot) handles moderation, reminders and music playback. For [Fab Seller Tracker Bot](https://github.com/NEVARLeVrai/FabSellerTrackerBot), I added translations, logging and a queue for announcements.
-
 ## 💓 Donations
 You can support my work through GitHub Sponsors, Patreon or Buy Me a Coffee.
 
